@@ -1,9 +1,0 @@
-__pycache__/
-.venv/
-venv/
-.env
-calibration.json
-history.db
-*.pyc
-.idea/
-.vscode/
