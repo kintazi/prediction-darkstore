@@ -1,0 +1,5 @@
+opencv-python
+numpy
+zxing-cpp
+httpx
+pyserial

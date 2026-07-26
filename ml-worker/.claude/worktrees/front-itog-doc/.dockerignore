@@ -1,0 +1,16 @@
+.env
+.git
+.gitignore
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+model_data/
+*.csv
+*.cbm
+*.md
+lint.py
+ruff.toml
+split_mart.py

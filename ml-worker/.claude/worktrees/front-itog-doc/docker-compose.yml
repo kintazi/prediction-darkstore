@@ -1,0 +1,12 @@
+services:
+  ml-worker:
+    build: .
+    env_file: .env
+    restart: unless-stopped
+    volumes:
+      - ./model_data:/model_data:ro
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
